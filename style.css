@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Spring;
+}
+@font-face {
+    font-family: Spring;
+    src: url(./Spring\ Leaves.ttf);
+}
+html{
+    scroll-behavior: smooth;
+}
+:root{
+    --white-clr:#fff;
+    --black-clr:#000;
+    --light-black:#333;
+    --primary-clr:#e6303d;
+    --secondary-clr:#eee;
+    --tag-clr:#7cc576;
+}
+/* Basic styling */
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+img{
+    height: 100%;
+    width: 100%;
+    display: block;
+}
+/* Navbar Styling */
+.logo{
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
